@@ -118,6 +118,9 @@ main [id] { scroll-margin-top: 132px; }
 }
 .deadline-banner span { color: var(--mint); font-size: .76rem; font-weight: 900; letter-spacing: .12em; text-transform: uppercase; }
 .deadline-banner strong { font-family: "Roboto Slab", Georgia, serif; font-size: clamp(1.35rem, 3vw, 2rem); font-weight: 500; }
+.deadline-update { display: flex; flex-wrap: wrap; gap: .25rem .75rem; align-items: baseline; }
+.deadline-update del { color: rgba(255,255,255,.58); font-size: .72em; }
+.deadline-update ins { color: var(--white); text-decoration: none; }
 .deadline-banner .prize-teaser { display: block; margin-top: .55rem; color: var(--white); font-size: .9rem; letter-spacing: .01em; text-transform: none; }
 .deadline-actions { display: flex; flex-wrap: wrap; gap: .75rem; justify-content: flex-end; }
 
@@ -188,6 +191,8 @@ h2 { margin-bottom: .8rem; font-family: "Roboto Slab", Georgia, serif; font-size
 .dates { border-top: 1px solid var(--line); }
 .date-row { display: grid; grid-template-columns: 11rem 1fr auto; gap: 2rem; padding: 1.25rem .25rem; align-items: center; border-bottom: 1px solid var(--line); }
 .date-row time { color: var(--green); font-weight: 900; }
+.date-change { display: grid; gap: .2rem; }
+.date-change del { color: var(--muted); font-size: .8rem; }
 .date-row strong { font-size: 1.05rem; }
 .date-row span { color: var(--muted); font-size: .84rem; }
 .note { padding: 1.3rem 1.5rem; border-left: 4px solid var(--amber); background: var(--white); color: var(--muted); }
