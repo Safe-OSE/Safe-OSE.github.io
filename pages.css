@@ -129,6 +129,8 @@ section.alt { background: var(--cream); }
 .section-head { display: grid; grid-template-columns: .65fr 1.35fr; gap: 3rem; margin-bottom: 2.5rem; }
 h2 { margin-bottom: .8rem; font-family: "Roboto Slab", Georgia, serif; font-size: clamp(2.2rem, 4vw, 3.7rem); font-weight: 500; }
 .section-copy { margin: 0; color: var(--muted); font-size: 1.08rem; }
+.submission-subsection { margin-top: 1.5rem; padding-top: 1.35rem; border-top: 1px solid var(--line); }
+.submission-subsection h3 { margin: 0 0 .65rem; font-family: "Roboto Slab", Georgia, serif; font-size: 1.35rem; font-weight: 600; }
 .topics { display: grid; grid-template-columns: repeat(2, 1fr); gap: .75rem; padding: 0; list-style: none; }
 .topics li { position: relative; padding: 1rem 1rem 1rem 2.7rem; border: 1px solid var(--line); border-radius: .9rem; background: rgba(255,255,255,.5); font-weight: 650; }
 .topics li::before { position: absolute; left: 1rem; content: "↗"; color: var(--green); font-weight: 900; }
